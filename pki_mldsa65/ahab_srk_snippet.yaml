@@ -1,0 +1,9 @@
+# Paste this under your AHAB container configuration (e.g. in bootable_image.yaml or ahab_template.yaml)
+# Note: For ML-DSA, AHAB version 2.0+ or specific container formats may be required.
+srk_table:
+  hash_algorithm: sha3_384
+  srk_array:
+    - pki_mldsa65/srk_key0_private.pub
+    - pki_mldsa65/srk_key1_private.pub
+    - pki_mldsa65/srk_key2_private.pub
+    - pki_mldsa65/srk_key3_private.pub

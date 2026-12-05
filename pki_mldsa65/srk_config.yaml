@@ -1,0 +1,10 @@
+# AHAB SRK Table configuration for ML-DSA-65
+family: mimx9596
+
+srk_table:
+  hash_algorithm: sha3_384
+  srk_array:
+    - srk_key0_private.pub
+    - srk_key1_private.pub
+    - srk_key2_private.pub
+    - srk_key3_private.pub
